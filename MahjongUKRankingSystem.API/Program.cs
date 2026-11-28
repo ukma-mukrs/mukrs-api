@@ -27,7 +27,8 @@ builder.Services.AddCors(options =>
         {
             policy.WithOrigins(
                 "https://20260210ukmatest.github.io",
-                "https://ukma-mukrs.codeberg.page"
+                "https://ukma-mukrs.codeberg.page",
+                "https://mukrs.ukmahjong.co.uk"
             );
         });
 });
